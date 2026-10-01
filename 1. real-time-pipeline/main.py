@@ -20,6 +20,8 @@ from inference_engine import InferenceEngine
 from result_store    import ResultStore
 
 
+import utils.transport
+import utils.session
 # ──────────────────────────────────────────────────────────────────────
 # Config loader
 # ──────────────────────────────────────────────────────────────────────
